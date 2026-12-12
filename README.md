@@ -30,10 +30,10 @@ Satellite_Sensor_Node/
 │   ├── Satellite_Sensor_Node.kicad_sch    # Schematic file
 │   ├── Satellite_Sensor_Node.kicad_pcb    # PCB layout (placeholder)
 │   └── Satellite_Sensor_Node.kicad_pro    # Project file
-
 ├── Results/
 │   ├── Satellite_Sensor_Node.pdf          # Schematic PDF export
 │   └── Satellite_Sensor_Node.svg          # Schematic SVG export
+├── LICENSE
 └── README.md                              # This file
 ```
 
