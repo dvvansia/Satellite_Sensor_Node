@@ -1,0 +1,23 @@
+# KiCAD temporary files
+*~
+*.bak
+*bak*
+#auto_saved_files#
+*_backup-*
+_autosave-*
+~*.lck
+
+# KiCAD cache files
+fp-info-cache
+sym-info-cache
+
+# KiCAD project local files (machine-specific)
+*.kicad_prl
+*.kicad_pro.local
+
+
+# Lock files
+*.lck
+
+# Backup folders
+*-backups/

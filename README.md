@@ -3,21 +3,8 @@
 **A satellite-compatible sensor node schematic designed in KiCAD 9.0 for environmental monitoring and wireless telemetry.**
 
 ![KiCAD](https://img.shields.io/badge/KiCAD-9.0-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![License](https://img.shields.io/badge/License-MIT-green)](./LICENSE)
 ![Status](https://img.shields.io/badge/Status-Schematic%20Complete-brightgreen)
-
-## 🌐 Live Portfolio Website
-
-**View the interactive cyanotype blueprint portfolio:** https://dvvansia.github.io/Satelliet_Sensor_Node
-
-The website features:
-- 4-sheet interactive engineering blueprint with cyanotype aesthetic
-- Live RF link budget calculator with real-time physics recalculation
-- Detailed subsystem callouts with simulation results and schematics
-- Engineering roadmap and contact form
-- Responsive design with GitHub Pages deployment
-
----
 
 ## Overview
 
@@ -42,9 +29,8 @@ Satellite_Sensor_Node/
 ├── Satellite_Sensor_Node/
 │   ├── Satellite_Sensor_Node.kicad_sch    # Schematic file
 │   ├── Satellite_Sensor_Node.kicad_pcb    # PCB layout (placeholder)
-│   ├── Satellite_Sensor_Node.kicad_pro    # Project file
-│   ├── Satellite_Sensor_Node.kicad_prl    # Project local settings
-│   └── Satellite_Sensor_Node-backups/     # Auto-backups
+│   └── Satellite_Sensor_Node.kicad_pro    # Project file
+
 ├── Results/
 │   ├── Satellite_Sensor_Node.pdf          # Schematic PDF export
 │   └── Satellite_Sensor_Node.svg          # Schematic SVG export
@@ -306,7 +292,7 @@ T_BMP: 25.34 C | P: 1013.2 hPa | T_LM35: 24.80 C
 
 ## License
 
-MIT License — Educational and research use.
+MIT License, see [LICENSE](./LICENSE). Educational and research use.
 
 ---
 
@@ -322,6 +308,6 @@ Location: Bremen, Germany
 *Part of Satellite Engineering Track portfolio projects for career in spacecraft avionics and sensor systems.*
 
 **Other Portfolio Projects:**
-- [Buck Converter LTSpice](https://github.com/dvvansia/buck_convertor_LTSpice) — 93% efficiency DC-DC converter
-- [ADC Sensor Interface Proteus](https://github.com/dvvansia/adc_sensor_interface_proteus) — Multi-channel telemetry
+- [Buck Converter LTspice](https://github.com/dvvansia/Buck-Converter-LTspice) — 92% efficient DC-DC converter (simulation)
+- [ADC Sensor Interface Proteus](https://github.com/dvvansia/ADC_Sensor_Interface_Proteus) — Multi-channel telemetry
 - [RF Link Budget Calculator](https://github.com/dvvansia/RF_Link_Budget_Calculator) — MATLAB satellite link analysis
